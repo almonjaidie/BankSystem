@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Backend/">
+    <Project Path="src/Backend/BankSystem.Api/BankSystem.Api.csproj" />
+    <Project Path="src/Backend/BankSystem.Application/BankSystem.Application.csproj" />
+    <Project Path="src/Backend/BankSystem.Domain/BankSystem.Domain.csproj" />
+    <Project Path="src/Backend/BankSystem.Infrastructure.Kyc.Didit/BankSystem.Infrastructure.Kyc.Didit.csproj" />
+    <Project Path="src/Backend/BankSystem.Infrastructure.PostgreSql/BankSystem.Infrastructure.PostgreSql.csproj" />
+    <Project Path="src/Backend/BankSystem.Infrastructure.SqlServer/BankSystem.Infrastructure.SqlServer.csproj" />
+    <Project Path="src/Backend/BankSystem.Infrastructure/BankSystem.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BankSystem.UnitTests/BankSystem.UnitTests.csproj" />
+  </Folder>
+</Solution>

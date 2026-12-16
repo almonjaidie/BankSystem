@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BankSystem.Mobile.Views.DepositPage"
+             Title="Deposit" BackgroundColor="{StaticResource PageBackground}">
+    <ScrollView><VerticalStackLayout Padding="24" Spacing="12">
+        <Label Text="Deposit Funds" FontSize="28" FontAttributes="Bold" />
+        <Label Text="Add money to your account (requires approved KYC)." TextColor="{StaticResource Gray500}" />
+        <Picker x:Name="AccountPicker" Title="Select account" />
+        <Entry x:Name="AmountEntry" Placeholder="Amount" Keyboard="Numeric" />
+        <Entry x:Name="DescriptionEntry" Placeholder="Description (optional)" />
+        <Button Text="Deposit" Clicked="OnDepositClicked" />
+        <Label x:Name="MessageLabel" />
+        <ActivityIndicator x:Name="Busy" IsVisible="False" IsRunning="False" />
+    </VerticalStackLayout></ScrollView>
+</ContentPage>

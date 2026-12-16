@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="BankSystem.Mobile.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:BankSystem.Mobile.Views"
+    Title="Bank System"
+    Shell.BackgroundColor="{StaticResource AppBackground}"
+    Shell.ForegroundColor="{StaticResource TextPrimary}"
+    Shell.TitleColor="{StaticResource TextPrimary}"
+    Shell.TabBarBackgroundColor="{StaticResource SurfaceBackground}"
+    Shell.TabBarForegroundColor="{StaticResource Primary}"
+    Shell.TabBarTitleColor="{StaticResource Primary}"
+    Shell.TabBarUnselectedColor="{StaticResource Gray400}"
+    FlyoutBackgroundColor="{StaticResource AppBackground}">
+
+    <Shell.FlyoutHeader>
+        <VerticalStackLayout Padding="24" BackgroundColor="{StaticResource SurfaceBackground}" Spacing="6">
+            <Label Text="Bank System" FontSize="26" FontAttributes="Bold" TextColor="{StaticResource TextPrimary}" />
+            <Label Text="Secure Digital Banking" FontSize="13" TextColor="{StaticResource TextSecondary}" />
+        </VerticalStackLayout>
+    </Shell.FlyoutHeader>
+
+    <ShellContent Route="SplashPage" FlyoutItemIsVisible="False" ContentTemplate="{DataTemplate views:SplashPage}" />
+    <ShellContent Route="WelcomePage" FlyoutItemIsVisible="False" ContentTemplate="{DataTemplate views:WelcomePage}" />
+    <ShellContent Route="LoginPage" FlyoutItemIsVisible="False" ContentTemplate="{DataTemplate views:LoginPage}" />
+    <ShellContent Route="RegisterPage" FlyoutItemIsVisible="False" ContentTemplate="{DataTemplate views:RegisterPage}" />
+    <ShellContent Route="ForgotPasswordPage" FlyoutItemIsVisible="False" ContentTemplate="{DataTemplate views:ForgotPasswordPage}" />
+    <ShellContent Route="ResetPasswordPage" FlyoutItemIsVisible="False" ContentTemplate="{DataTemplate views:ResetPasswordPage}" />
+
+    <TabBar Route="main">
+        <ShellContent Title="Home" Route="DashboardPage" ContentTemplate="{DataTemplate views:DashboardPage}" />
+        <ShellContent Title="Accounts" Route="AccountsPage" ContentTemplate="{DataTemplate views:AccountsPage}" />
+        <ShellContent Title="Transfer" Route="TransferPage" ContentTemplate="{DataTemplate views:TransferPage}" />
+        <ShellContent Title="History" Route="TransactionsPage" ContentTemplate="{DataTemplate views:TransactionsPage}" />
+        <ShellContent Title="Profile" Route="ProfilePage" ContentTemplate="{DataTemplate views:ProfilePage}" />
+    </TabBar>
+
+    <FlyoutItem Title="KYC Verification" Route="KycFlyout">
+        <ShellContent Title="KYC" Route="KycPage" ContentTemplate="{DataTemplate views:KycPage}" />
+    </FlyoutItem>
+    <FlyoutItem Title="Notifications" Route="NotificationsFlyout">
+        <ShellContent Title="Notifications" Route="NotificationsPage" ContentTemplate="{DataTemplate views:NotificationsPage}" />
+    </FlyoutItem>
+    <FlyoutItem Title="Security" Route="SecurityFlyout">
+        <ShellContent Title="Security" Route="SecuritySettingsPage" ContentTemplate="{DataTemplate views:SecuritySettingsPage}" />
+    </FlyoutItem>
+    <FlyoutItem Title="Support" Route="SupportFlyout">
+        <ShellContent Title="Support" Route="SupportPage" ContentTemplate="{DataTemplate views:SupportPage}" />
+    </FlyoutItem>
+
+    <MenuItem Text="Logout" Clicked="OnLogoutClicked" />
+</Shell>

@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BankSystem.Mobile.Views.SecuritySettingsPage"
+             Title="Security" BackgroundColor="{StaticResource PageBackground}">
+    <ScrollView><VerticalStackLayout Padding="24" Spacing="12">
+        <Label Text="Security Settings" FontSize="28" FontAttributes="Bold" />
+        <Border BackgroundColor="{StaticResource CardBackground}" Padding="16" Stroke="{StaticResource BorderSubtle}"><Border.StrokeShape><RoundRectangle CornerRadius="16"/></Border.StrokeShape>
+            <VerticalStackLayout Spacing="8">
+                <Label Text="Session" FontAttributes="Bold" />
+                <Label Text="JWT access/refresh tokens are stored in platform secure storage." TextColor="{StaticResource Gray500}" />
+                <Button Text="Change Password" Clicked="OnChangePasswordClicked" />
+                <Button Text="Logout" Clicked="OnLogoutClicked" Style="{StaticResource DangerButtonStyle}" />
+            </VerticalStackLayout>
+        </Border>
+        <Border BackgroundColor="{StaticResource CardBackground}" Padding="16" Stroke="{StaticResource BorderSubtle}"><Border.StrokeShape><RoundRectangle CornerRadius="16"/></Border.StrokeShape>
+            <VerticalStackLayout Spacing="8">
+                <Label Text="Biometric / MFA" FontAttributes="Bold" />
+                <Label Text="Biometric unlock and MFA enrollment require platform-specific integration and backend MFA endpoints. Not fully implemented yet." TextColor="{StaticResource Gray500}" />
+            </VerticalStackLayout>
+        </Border>
+    </VerticalStackLayout></ScrollView>
+</ContentPage>
+
+
+

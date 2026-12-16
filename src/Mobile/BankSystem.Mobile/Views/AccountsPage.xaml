@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BankSystem.Mobile.Views.AccountsPage"
+             Title="Accounts" BackgroundColor="{StaticResource PageBackground}">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+            <Label Text="Account Management" FontSize="28" FontAttributes="Bold" TextColor="{StaticResource PrimaryDarkText}" />
+            <Button Text="Create New Account" Clicked="OnCreateClicked" />
+            <Button Text="Refresh" Clicked="OnRefreshClicked" Style="{StaticResource SecondaryButtonStyle}" />
+            <Label x:Name="ErrorLabel" TextColor="{StaticResource Danger}" />
+            <ActivityIndicator x:Name="Busy" IsVisible="False" IsRunning="False" />
+            <VerticalStackLayout x:Name="AccountsList" Spacing="10" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+

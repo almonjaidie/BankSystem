@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BankSystem.Mobile.Views.ProfilePage"
+             Title="Profile" BackgroundColor="{StaticResource PageBackground}">
+    <ScrollView><VerticalStackLayout Padding="24" Spacing="10">
+        <Label Text="Customer Profile" FontSize="28" FontAttributes="Bold" />
+        <Label x:Name="SummaryLabel" TextColor="{StaticResource Gray500}" />
+        <Entry x:Name="FirstName" Placeholder="First name" />
+        <Entry x:Name="LastName" Placeholder="Last name" />
+        <Entry x:Name="Phone" Placeholder="Phone" />
+        <Entry x:Name="Address" Placeholder="Address line 1" />
+        <Entry x:Name="City" Placeholder="City" />
+        <Entry x:Name="Country" Placeholder="Country code (e.g. US)" />
+        <Button Text="Save Profile" Clicked="OnSaveClicked" />
+        <Button Text="Refresh" Clicked="OnRefreshClicked" Style="{StaticResource SecondaryButtonStyle}" />
+        <Label x:Name="MessageLabel" />
+        <ActivityIndicator x:Name="Busy" IsVisible="False" IsRunning="False" />
+    </VerticalStackLayout></ScrollView>
+</ContentPage>
+

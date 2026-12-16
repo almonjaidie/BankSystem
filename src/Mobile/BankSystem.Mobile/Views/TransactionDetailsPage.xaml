@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BankSystem.Mobile.Views.TransactionDetailsPage"
+             Title="Transaction Details" BackgroundColor="{StaticResource PageBackground}">
+    <ScrollView><VerticalStackLayout Padding="24" Spacing="10">
+        <Label Text="Receipt" FontSize="28" FontAttributes="Bold" />
+        <Border BackgroundColor="{StaticResource CardBackground}" Padding="18" Stroke="{StaticResource BorderSubtle}">
+            <Border.StrokeShape><RoundRectangle CornerRadius="18"/></Border.StrokeShape>
+            <VerticalStackLayout Spacing="8">
+                <Label x:Name="RefLabel" FontAttributes="Bold" />
+                <Label x:Name="TypeLabel" />
+                <Label x:Name="StatusLabel" />
+                <Label x:Name="AmountLabel" FontSize="24" FontAttributes="Bold" TextColor="{StaticResource Primary}" />
+                <Label x:Name="DateLabel" />
+                <Label x:Name="SourceLabel" />
+                <Label x:Name="DestLabel" />
+                <Label x:Name="DescLabel" />
+            </VerticalStackLayout>
+        </Border>
+        <Label Text="This receipt reflects a real API response from the backend transaction endpoint." TextColor="{StaticResource Gray500}" />
+    </VerticalStackLayout></ScrollView>
+</ContentPage>
+
+

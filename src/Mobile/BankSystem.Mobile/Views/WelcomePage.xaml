@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BankSystem.Mobile.Views.WelcomePage"
+             Shell.FlyoutBehavior="Disabled"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="{StaticResource PageBackground}">
+    <ScrollView>
+        <VerticalStackLayout Padding="28" Spacing="20" VerticalOptions="Center">
+            <Border Background="{StaticResource HeroGradientBrush}" Padding="24" StrokeThickness="0" Stroke="{StaticResource BorderSubtle}">
+                <Border.StrokeShape><RoundRectangle CornerRadius="28"/></Border.StrokeShape>
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Welcome to Bank System" FontSize="30" FontAttributes="Bold" TextColor="White"/>
+                    <Label Text="Manage accounts, transfer money, verify identity, and track transactions with a premium secure banking experience." TextColor="{StaticResource SoftHighlight}"/>
+                </VerticalStackLayout>
+            </Border>
+            <Border BackgroundColor="{StaticResource CardBackground}" Padding="20" Stroke="{StaticResource BorderSubtle}">
+                <Border.StrokeShape><RoundRectangle CornerRadius="20"/></Border.StrokeShape>
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Why Bank System" FontSize="20" FontAttributes="Bold" TextColor="{StaticResource PrimaryDarkText}"/>
+                    <Label Text="â€¢ Real-time account visibility" />
+                    <Label Text="â€¢ Secure transfers and payments" />
+                    <Label Text="â€¢ Didit identity verification" />
+                    <Label Text="â€¢ Professional admin-ready platform" />
+                </VerticalStackLayout>
+            </Border>
+            <Button Text="Login" Clicked="OnLoginClicked" />
+            <Button Text="Create Account" Clicked="OnRegisterClicked" Style="{StaticResource SecondaryButtonStyle}" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+
+
+
+

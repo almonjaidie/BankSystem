@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BankSystem.Mobile.Views.TransferPage"
+             Title="Transfer" BackgroundColor="{StaticResource PageBackground}">
+    <ScrollView><VerticalStackLayout Padding="24" Spacing="12">
+        <Label Text="Transfer Money" FontSize="28" FontAttributes="Bold" />
+        <Label Text="Send money securely between accounts (requires approved KYC)." TextColor="{StaticResource Gray500}" />
+        <Picker x:Name="SourcePicker" Title="From account" />
+        <Entry x:Name="DestinationEntry" Placeholder="Destination account ID (GUID)" />
+        <Entry x:Name="AmountEntry" Placeholder="Amount" Keyboard="Numeric" />
+        <Entry x:Name="DescriptionEntry" Placeholder="Description (optional)" />
+        <Button Text="Send Transfer" Clicked="OnTransferClicked" />
+        <Button Text="Manage Beneficiaries" Clicked="OnBeneficiariesClicked" Style="{StaticResource SecondaryButtonStyle}" />
+        <Label x:Name="MessageLabel" />
+        <ActivityIndicator x:Name="Busy" IsVisible="False" IsRunning="False" />
+    </VerticalStackLayout></ScrollView>
+</ContentPage>
+

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BankSystem.Mobile.Views.TransactionsPage"
+             Title="Transactions" BackgroundColor="{StaticResource PageBackground}">
+    <ScrollView><VerticalStackLayout Padding="20" Spacing="12">
+        <Label Text="Transaction History" FontSize="28" FontAttributes="Bold" TextColor="{StaticResource PrimaryDarkText}" />
+        <Label Text="Recent activity and receipts." TextColor="{StaticResource Gray500}" />
+        <Border Style="{StaticResource WarningCardBorderStyle}">
+            <Border.StrokeShape><RoundRectangle CornerRadius="14"/></Border.StrokeShape>
+            <Label x:Name="InfoLabel" Text="Transaction history list endpoint is not available in the backend yet. Completed transfers/deposits/withdrawals show receipts after submission. No fake transactions are displayed." TextColor="{StaticResource Warning}"/>
+        </Border>
+        <Button Text="Refresh" Clicked="OnRefreshClicked" />
+        <Label x:Name="ErrorLabel" TextColor="{StaticResource Danger}" />
+        <VerticalStackLayout x:Name="List" Spacing="10" />
+    </VerticalStackLayout></ScrollView>
+</ContentPage>
+

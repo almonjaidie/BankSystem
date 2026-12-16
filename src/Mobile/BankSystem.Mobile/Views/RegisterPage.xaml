@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BankSystem.Mobile.Views.RegisterPage"
+             Shell.FlyoutBehavior="Disabled"
+             Title="Register"
+             BackgroundColor="{StaticResource PageBackground}">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="12" MaximumWidthRequest="560" HorizontalOptions="Center">
+            <Label Text="Create your account" FontSize="30" FontAttributes="Bold" TextColor="{StaticResource PrimaryDarkText}" />
+            <Label Text="Open a secure Bank System account in minutes." TextColor="{StaticResource Gray500}" />
+            <Border BackgroundColor="{StaticResource CardBackground}" Padding="20" Stroke="{StaticResource BorderSubtle}">
+                <Border.StrokeShape><RoundRectangle CornerRadius="20"/></Border.StrokeShape>
+                <VerticalStackLayout Spacing="10">
+                    <Entry x:Name="FirstName" Placeholder="First name" />
+                    <Entry x:Name="LastName" Placeholder="Last name" />
+                    <Entry x:Name="Email" Placeholder="Email" Keyboard="Email" />
+                    <Entry x:Name="Phone" Placeholder="Phone (optional)" Keyboard="Telephone" />
+                    <Entry x:Name="Password" Placeholder="Password (min 8 chars)" IsPassword="True" />
+                    <Button Text="Register" Clicked="OnRegisterClicked" />
+                    <Button Text="Back to login" Clicked="OnBackClicked" Style="{StaticResource GhostButtonStyle}" />
+                    <Label x:Name="ErrorLabel" TextColor="{StaticResource Danger}" />
+                    <ActivityIndicator x:Name="Busy" IsVisible="False" IsRunning="False" />
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+
+
+

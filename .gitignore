@@ -1,0 +1,46 @@
+## .NET / Visual Studio
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.idea/
+.vscode/
+*.DotSettings.user
+
+## Build / test
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+artifacts/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Secrets / env
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+appsettings.*.local.json
+secrets.json
+
+## MAUI / mobile
+*.apk
+*.aab
+*.ipa
+*.app
+**/Platforms/Android/Resources/Resource.designer.cs
+
+## Logs
+logs/
+*.log
+
+## Docker local data
+.docker-data/

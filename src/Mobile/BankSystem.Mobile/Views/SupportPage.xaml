@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BankSystem.Mobile.Views.SupportPage"
+             Title="Support" BackgroundColor="{StaticResource PageBackground}">
+    <ScrollView><VerticalStackLayout Padding="24" Spacing="12">
+        <Label Text="Customer Support" FontSize="28" FontAttributes="Bold" />
+        <Label Text="Need help? Contact Bank System support." TextColor="{StaticResource Gray500}" />
+        <Border BackgroundColor="{StaticResource CardBackground}" Padding="16" Stroke="{StaticResource BorderSubtle}"><Border.StrokeShape><RoundRectangle CornerRadius="16"/></Border.StrokeShape>
+            <VerticalStackLayout Spacing="8">
+                <Label Text="Support channels" FontAttributes="Bold" />
+                <Label Text="Email: support@banksystem.local (configure for production)" />
+                <Label Text="Phone: +1 (000) 000-0000 (placeholder)" />
+            </VerticalStackLayout>
+        </Border>
+        <Entry x:Name="SubjectEntry" Placeholder="Subject" />
+        <Editor x:Name="MessageEditor" Placeholder="Describe your issue" AutoSize="TextChanges" HeightRequest="120" />
+        <Button Text="Submit Ticket" Clicked="OnSubmitClicked" />
+        <Label x:Name="MessageLabel" TextColor="{StaticResource Warning}" />
+    </VerticalStackLayout></ScrollView>
+</ContentPage>
+
+

@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BankSystem.Mobile.Views.DashboardPage"
+             Title="Dashboard"
+             BackgroundColor="{StaticResource PageBackground}">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="18">
+            <VerticalStackLayout Spacing="4">
+                <Label Text="Good to see you" Style="{StaticResource CaptionLabelStyle}" TextColor="{StaticResource SecondaryAccent}" />
+                <Label Text="Dashboard" Style="{StaticResource PageTitleLabelStyle}" />
+                <Label Text="Your finances, secure and in control." Style="{StaticResource BodyLabelStyle}" />
+            </VerticalStackLayout>
+
+            <Border Style="{StaticResource GlassCardBorderStyle}" Padding="22" StrokeThickness="1">
+                <Border.Background>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                        <GradientStop Color="#134736" Offset="0.0" />
+                        <GradientStop Color="#0F8F66" Offset="0.55" />
+                        <GradientStop Color="#0B5F47" Offset="1.0" />
+                    </LinearGradientBrush>
+                </Border.Background>
+                <VerticalStackLayout Spacing="10">
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                        <Label Text="Total Available Balance" TextColor="{StaticResource SoftHighlight}" FontSize="13" />
+                        <Border Grid.Column="1" BackgroundColor="#2AFFFFFF" Stroke="{StaticResource BorderSubtle}" Padding="10,4" StrokeThickness="1">
+                            <Border.StrokeShape><RoundRectangle CornerRadius="12" /></Border.StrokeShape>
+                            <Label Text="SECURE" FontSize="10" FontAttributes="Bold" TextColor="{StaticResource SoftHighlight}" />
+                        </Border>
+                    </Grid>
+                    <Label x:Name="TotalBalanceLabel" Text="$0.00" FontSize="36" FontAttributes="Bold" TextColor="{StaticResource White}" />
+                    <Label x:Name="SummaryLabel" Text="Loading accounts..." TextColor="{StaticResource SoftHighlight}" FontSize="13" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Label Text="Quick Actions" Style="{StaticResource SectionTitleLabelStyle}" />
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="12" RowDefinitions="Auto,Auto" RowSpacing="12">
+                <Button Text="Transfer" Clicked="OnTransferClicked" />
+                <Button Grid.Column="1" Text="Deposit" Clicked="OnDepositClicked" Style="{StaticResource SecondaryButtonStyle}" />
+                <Button Grid.Row="1" Text="Withdraw" Clicked="OnWithdrawClicked" Style="{StaticResource SecondaryButtonStyle}" />
+                <Button Grid.Row="1" Grid.Column="1" Text="KYC Status" Clicked="OnKycClicked" Style="{StaticResource SecondaryButtonStyle}" />
+            </Grid>
+
+            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10" Margin="0,6,0,0">
+                <Label Text="My Accounts" Style="{StaticResource SectionTitleLabelStyle}" VerticalOptions="Center" />
+                <Label Grid.Column="1" Text="Live balances" Style="{StaticResource CaptionLabelStyle}" VerticalOptions="Center" />
+            </Grid>
+
+            <Border Style="{StaticResource CardBorderStyle}" Padding="14" IsVisible="{Binding Source={x:Reference Busy}, Path=IsRunning}">
+                <HorizontalStackLayout Spacing="10" VerticalOptions="Center">
+                    <ActivityIndicator x:Name="Busy" IsVisible="False" IsRunning="False" />
+                    <Label Text="Loading your accounts..." Style="{StaticResource BodyLabelStyle}" VerticalOptions="Center" />
+                </HorizontalStackLayout>
+            </Border>
+
+            <Label x:Name="ErrorLabel" TextColor="{StaticResource Danger}" />
+            <VerticalStackLayout x:Name="AccountsList" Spacing="12" />
+
+            <Button Text="Open Account Management" Clicked="OnAccountsClicked" Style="{StaticResource SecondaryButtonStyle}" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
