@@ -44,3 +44,9 @@ logs/
 
 ## Docker local data
 .docker-data/
+
+# Local configuration and build logs
+.env.example
+docker-compose.dev.yml
+src/Backend/BankSystem.Api/appsettings*.json
+src/Mobile/BankSystem.Mobile/build-log.txt
